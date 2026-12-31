@@ -1,24 +1,19 @@
 {
   "highlights": [
     {
-      "value": "2×",
-      "label": "Conversion among flagged leads",
-      "organization": "OpenSesame"
+      "title": "Product Management",
+      "description": "New product feature, from discovery to go-to-market",
+      "organization": "Priceline"
     },
     {
-      "value": "45%",
-      "label": "Auction margin increase",
+      "title": "Analytics",
+      "description": "Daily task engine for account managers",
       "organization": "Spinny"
     },
     {
-      "value": "1,000+",
-      "label": "Dormant dealers reactivated",
-      "organization": "Spinny"
-    },
-    {
-      "value": "5–7 hrs",
-      "label": "Reporting time saved weekly",
-      "organization": "DecisionTree Analytics"
+      "title": "Agentic AI",
+      "description": "Agent workflows for seven business processes",
+      "organization": "Columbia Executive Education"
     }
   ]
 }

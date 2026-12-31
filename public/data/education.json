@@ -3,16 +3,33 @@
     {
       "institution": "Columbia University",
       "initials": "CU",
-      "date": "JAN 2025 – EXPECTED DEC 2026",
+      "date": "AUG 2025 – DEC 2026",
       "location": "NEW YORK, NY",
       "degree": "M.S. Business Analytics",
-      "summary": "Statistics, optimization, and AI—with a business lens.",
+      "summary": "GPA: 3.8 / 4.0. Statistics, optimization, and AI, with a business lens.",
+      "recognition": [
+        {
+          "name": "Honors",
+          "items": [
+            "Business Analytics Graduate Fellowship (faculty-nominated)"
+          ]
+        },
+        {
+          "name": "Leadership & community",
+          "items": [
+            "Professional Development & Leadership (PDL) Fellow",
+            "IEOR Ambassador",
+            "IEOR Peer Navigator",
+            "Indian Students Association at Columbia"
+          ]
+        }
+      ],
       "courseGroups": [
         {
           "name": "Data & decision science",
           "courses": [
             "Probability, Statistics & Simulation",
-            "Machine Learning",
+            "Data Analytics and Machine Learning",
             "Optimization Models & Methods",
             "Business Analytics"
           ]
@@ -22,14 +39,14 @@
           "courses": [
             "Foundations of AI",
             "Generative AI",
-            "AI Applications in Finance (enrolled)",
-            "Agentic AI for OR and FE (current)"
+            "Agentic AI for OR and FE"
           ]
         },
         {
           "name": "Business & product",
           "courses": [
             "Product Management",
+            "Digital Product Management Lab",
             "Marketing Analytics",
             "Process Improvement & Growth",
             "Operations Strategy"
@@ -43,7 +60,7 @@
       "date": "AUG 2019 – MAY 2022",
       "location": "DELHI, INDIA",
       "degree": "B.S. (Honors) Statistics",
-      "summary": "GPA: 3.97 / 4.0. A foundation in statistical inference, regression, and econometrics.",
+      "summary": "GPA: 3.97 / 4.0. A foundation in statistical inference, linear algebra, regression, and econometrics.",
       "courseGroups": []
     }
   ]

@@ -38,6 +38,7 @@ function renderEducation(schools) {
       <div><p class="eyebrow">${escapeHtml(school.date)} · ${escapeHtml(school.location)}</p>
         <h3>${escapeHtml(school.institution)}</h3><p class="degree">${escapeHtml(school.degree)}</p>
         <p>${escapeHtml(school.summary)}</p>
+        ${school.recognition ? `<div class="course-columns">${school.recognition.map(group => `<div><h4>${escapeHtml(group.name)}</h4><p>${group.items.map(escapeHtml).join(' · ')}</p></div>`).join('')}</div>` : ''}
         <div class="course-columns">${school.courseGroups.map(group => `<div><h4>${escapeHtml(group.name)}</h4><p>${group.courses.map(escapeHtml).join(' · ')}</p></div>`).join('')}</div>
       </div>
     </article>`).join('');
@@ -52,8 +53,8 @@ async function init() {
     ['data/work-experience.json', '#experience-grid', data => renderTiles(data.experiences, 'experience-grid')],
     ['data/education.json', '#education-list', data => renderEducation(data.education)],
     ['data/skills.json', '#skills-groups', renderSkills],
-    ['data/highlights.json', '#stats-grid', data => {
-      document.querySelector('#stats-grid').innerHTML = data.highlights.map(stat => `<div><strong>${escapeHtml(stat.value)}</strong><span>${escapeHtml(stat.label)}</span><small>${escapeHtml(stat.organization)}</small></div>`).join('');
+    ['data/highlights.json', '#highlights-grid', data => {
+      document.querySelector('#highlights-grid').innerHTML = data.highlights.map(item => `<div><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.description)}</span><small>${escapeHtml(item.organization)}</small></div>`).join('');
     }]
   ];
   await Promise.all(sections.map(async ([path, selector, render]) => {
@@ -67,4 +68,25 @@ async function init() {
     }
   }));
 }
+function initEmailLinks() {
+  // mailto: does nothing without a mail app, so also copy the address and offer Gmail.
+  const notice = document.querySelector('#email-notice');
+  let timer;
+  document.querySelectorAll('a[href^="mailto:"]').forEach(link => link.addEventListener('click', async () => {
+    const address = link.getAttribute('href').replace('mailto:', '');
+    let copied = true;
+    try { await navigator.clipboard.writeText(address); }
+    catch { copied = false; }
+    const gmail = document.createElement('a');
+    gmail.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(address)}`;
+    gmail.target = '_blank';
+    gmail.rel = 'noopener noreferrer';
+    gmail.textContent = 'Open in Gmail ↗';
+    notice.replaceChildren(copied ? `Email copied: ${address}` : `Email me at ${address}`, gmail);
+    notice.classList.add('visible');
+    clearTimeout(timer);
+    timer = setTimeout(() => notice.classList.remove('visible'), 10000);
+  }));
+}
+initEmailLinks();
 init();

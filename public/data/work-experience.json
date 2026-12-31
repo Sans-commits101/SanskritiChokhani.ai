@@ -1,12 +1,48 @@
 {
   "experiences": [
     {
+      "category": "DEC 2026 · NEW YORK",
+      "title": "Columbia Executive Education",
+      "summary": "Course Assistant, Agentic AI for Business",
+      "subtitle": "Three-day program for senior executives at a global fertilizer producer",
+      "body": "<p>Helped executives turn everyday business processes into AI agent workflows in n8n, moving from core concepts to working automations they could take back and develop with their own teams.</p><h3>What I did</h3><ul><li>Guided executives with mixed technical backgrounds through hands-on n8n labs, from a first chat agent to multi-agent workflows.</li><li>Built and taught a market intelligence agent that finds the right internal experts, searches the web, and returns a sourced summary for review.</li><li>Coached participants as they built their own use cases, turning business rules into triggers, data checks, agent instructions, and approval steps.</li></ul><h3>Seven use cases across the business</h3><ul><li><strong>Invoice to pay:</strong> match each invoice to its purchase order and receipt, clear clean ones, and route exceptions to an accountant.</li><li><strong>Order to cash:</strong> find shipments that were never billed or paid, explain why, and recommend the next action.</li><li><strong>Logistics updates:</strong> read shipping emails, match them to the right voyage, and propose tracker updates for approval.</li><li><strong>Supply chain planning:</strong> when a disruption hits, compare replanning options on lead time, cost, service, and stability.</li><li><strong>Plant performance:</strong> flag input use that drifts from target, explain the likely cause, and suggest corrective action.</li><li><strong>Budget performance:</strong> spot large gaps between budget and actuals, request explanations, and draft commentary for review.</li><li><strong>Market intelligence:</strong> route questions to the right experts and combine their answers into a sourced summary.</li></ul><h3>Designing agents for production use</h3><ul><li>Structured outputs and routing, so results feed directly into the next system.</li><li>SQL and document retrieval (RAG), so agents answer from company data.</li><li>Single-agent and multi-agent designs, chosen to fit how each process works.</li><li>Guardrails and human approval, so a person signs off before anything important changes.</li></ul>",
+      "id": 1,
+      "initials": "CE"
+    },
+    {
+      "category": "SEP – DEC 2026 · NEW YORK",
+      "title": "Columbia Engineering",
+      "summary": "Course Assistant, IEOR E4101",
+      "subtitle": "Probability, Statistics & Simulation",
+      "body": "<ul><li>Designed rubrics and graded assignments on probability, statistical inference, and Monte Carlo simulation.</li><li>Held weekly office hours, breaking down complex statistical concepts into clear, practical steps.</li></ul>",
+      "id": 2,
+      "initials": "CU"
+    },
+    {
+      "category": "AUG – SEP 2026 · NEW YORK",
+      "title": "Columbia Engineering",
+      "summary": "Python Bootcamp Instructor",
+      "subtitle": "IEOR bootcamp for incoming graduate students",
+      "body": "<ul><li>Taught the IEOR Python bootcamp for incoming MSBA and MS&amp;E students, leading lectures and hands-on tutorials.</li></ul>",
+      "id": 3,
+      "initials": "CU"
+    },
+    {
+      "category": "JAN 2026 – DEC 2026 · NEW YORK",
+      "title": "Columbia Engineering",
+      "summary": "IEOR Student Ambassador",
+      "subtitle": "Industrial Engineering & Operations Research",
+      "body": "<ul><li>Represented the IEOR department to prospective students and industry partners.</li><li>Supported admissions, orientations, and employer relations events.</li></ul>",
+      "id": 4,
+      "initials": "CU"
+    },
+    {
       "category": "JAN – MAY 2026 · NEW YORK",
       "title": "OpenSesame",
       "summary": "Data Science Apprentice, Growth",
       "subtitle": "Conversion modeling & account segmentation",
-      "body": "<ul><li>Achieved 2× higher conversion among flagged leads by benchmarking XGBoost against L1-regularized logistic regression.</li><li>Used SHAP to identify conversion drivers and segmentation to surface high-value accounts.</li><li>Informed channel routing and marketing budget allocation through win rate and deal value.</li></ul>",
-      "id": 1,
+      "body": "<ul><li>Achieved 2× higher conversion among flagged leads by benchmarking XGBoost against L1-regularized logistic regression.</li><li>Used SHAP to identify conversion drivers and segmentation to surface high-value accounts.</li><li>Informed channel routing and marketing budget allocation through win rate and deal value.</li><li>Completed as an industry engagement through Columbia Engineering’s Analytics in Practice course.</li></ul>",
+      "id": 5,
       "initials": "OS"
     },
     {
@@ -14,17 +50,17 @@
       "title": "Zoetis",
       "summary": "Process Improvement Consultant",
       "subtitle": "Process analysis & repair strategy",
-      "body": "<ul><li>Mapped process bottlenecks and modeled in-house, OEM, and third-party repair alternatives.</li><li>Recommended an optimal repair strategy using turnaround time and cost as decision criteria.</li></ul>",
-      "id": 2,
+      "body": "<ul><li>Mapped process bottlenecks and modeled in-house, OEM, and third-party repair alternatives.</li><li>Recommended an optimal repair strategy using turnaround time and cost as decision criteria.</li><li>Completed as an industry project through Columbia Business School’s Process Improvement &amp; Growth course.</li></ul>",
+      "id": 6,
       "initials": "Z"
     },
     {
       "category": "DEC 2024 – JUN 2025 · GURUGRAM",
       "title": "Spinny",
       "summary": "Business Analyst, Auctions",
-      "subtitle": "Marketplace pricing, fraud detection & dealer growth",
-      "body": "<ul><li>Built an auction bidding model around price elasticity, bid distributions, and demand–supply gaps. Threshold optimization experiments delivered a 45% margin increase and reduced inventory turnaround by 17 hours.</li><li>Trained a fraud detection model on device and geolocation signals across 11K+ records, reducing margin leakage from 8% to 5%.</li><li>Designed a cohort-based campaign that reactivated 1,000+ dormant dealers and drove 20% month-over-month revenue growth.</li></ul>",
-      "id": 3,
+      "subtitle": "Task engine, account manager operations & dealer analytics",
+      "body": "<ul><li>Built a task engine that gave Key Account Managers across India a prioritized daily list for every dealer, covering payments, vehicle pickups, and high-priority offers, in a marketplace with 2,000+ active dealers a day.</li><li>Owned daily adherence reporting, showing zonal and operations leaders which tasks were completed and where support was needed.</li><li>Investigated one region's low adherence on the ground, found that real activity was going unrecorded, and fixed it by rematching managers to dealers by language and adding an approval step for offline activity.</li><li>Analyzed dealer behavior from first bid to purchase to find the biggest drop-off points, and tightened the rules around them.</li><li>Reviewed 200+ dealer conversations to understand why dealers went dormant and set new engagement rules.</li></ul>",
+      "id": 7,
       "initials": "S"
     },
     {
@@ -32,8 +68,8 @@
       "title": "DecisionTree Analytics",
       "summary": "Data Analyst",
       "subtitle": "US FMCG client · Customer lifecycle & reporting",
-      "body": "<ul><li>Built customer lifecycle segments spanning activation, retention, churn risk, and cross-sell to guide commercial strategy.</li><li>Optimized SQL pipelines through indexing and partitioning, reducing query runtime from 45 to 20 minutes.</li><li>Automated reporting to save cross-functional teams 5–7 hours per week.</li></ul>",
-      "id": 4,
+      "body": "<ul><li>Built customer lifecycle segments spanning activation, retention, churn risk, and cross-sell to guide commercial strategy.</li><li>Optimized SQL pipelines through indexing and partitioning, reducing query runtime from 45 to 20 minutes.</li><li>Automated reporting to save cross-functional teams 5–7 hours per week.</li><li>Led end-to-end BI: centralized multi-source data, designed data models, and built executive dashboards on revenue, margin, marketing performance, and Amazon retail analytics.</li></ul>",
+      "id": 8,
       "initials": "DT"
     }
   ]
