@@ -45,14 +45,14 @@
       "fact": "Closing childcare gaps across New York City at the lowest cost"
     },
     {
-      "category": "PRODUCT & ANALYTICS · COLUMBIA",
+      "category": "PRODUCT MANAGEMENT · COLUMBIA",
       "title": "Goodreads Book Club Matcher",
       "summary": "Turning a need for post-reading discussion into a prioritized product concept.",
       "subtitle": "Product Management · Group project · Spring 2026",
       "body": "<h3>The problem</h3><p>Readers often finish a book and want to talk about it right away, but have no one to talk to. Goodreads has the readers and the reading data, yet offers no easy way to connect people at that moment.</p><h3>How we built the product case</h3><ol><li><strong>Segment and persona:</strong> focused on frequent readers who want conversation as well as recommendations.</li><li><strong>Research:</strong> ran a reader survey and studied app reviews and community forums. Timing and shared taste mattered most.</li><li><strong>Jobs to be done:</strong> wrote and refined statements covering discussion, recommendations, and community.</li><li><strong>Prioritization:</strong> scored competing ideas with RICE and selected the Book Club Matcher.</li><li><strong>Product design:</strong> matched readers into small groups by book, finishing date, and taste, with AI prompts to start the discussion.</li><li><strong>Requirements:</strong> mapped data flows, wrote user stories across five epics, and built a Now, Next, Later roadmap.</li><li><strong>Goals and metrics:</strong> tied the feature to a business formula, chose Weekly Active Discussion Rate as the North Star, and set separate KPIs for beta and full launch.</li></ol><h3>Outcome</h3><p>The team produced a product plan and prototype, then pitched the concept in class. Stress-testing the plan moved trust-building features earlier in the roadmap.</p><h3>The takeaway</h3><p>Matching people on a shared interest is only half the problem. The match also has to happen while the interest is fresh, so timing became a core part of the product.</p>",
       "id": 5,
       "period": "Product Management · Group project · Spring 2026",
-      "label": "Product strategy",
+      "label": "Product management",
       "fact": "Matching readers who finished the same book into small discussion groups"
     },
     {
