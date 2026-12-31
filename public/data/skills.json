@@ -61,34 +61,40 @@
       "name": "Product management",
       "skills": [
         {
-          "label": "Customer research"
+          "label": "Customer segmentation"
         },
         {
-          "label": "Personas & jobs to be done"
+          "label": "Hypothesis-driven research"
         },
         {
-          "label": "RICE prioritization"
+          "label": "Personas & journey maps"
         },
         {
-          "label": "MRD & PRD writing"
+          "label": "Jobs to be done"
+        },
+        {
+          "label": "Prioritization frameworks"
+        },
+        {
+          "label": "MRDs & PRDs"
+        },
+        {
+          "label": "User stories & data flow diagrams"
         },
         {
           "label": "Roadmapping"
         },
         {
-          "label": "Agile planning & user stories"
+          "label": "Rapid prototyping"
         },
         {
-          "label": "Prototyping"
-        },
-        {
-          "label": "Success metrics"
+          "label": "North Star metrics & KPIs"
         },
         {
           "label": "Go-to-market planning"
         }
       ],
-      "note": "Taking an idea from customer need to a measurable launch plan."
+      "note": "Finding where customer needs, technology, and business goals meet."
     },
     {
       "name": "Strategy & operations",
