@@ -37,11 +37,11 @@
       "category": "OPTIMIZATION · COLUMBIA",
       "title": "NYC Childcare Deserts",
       "summary": "Two integer programming models to examine the cost of expanding childcare access.",
-      "subtitle": "Optimization Under Constraints · Spring 2026",
+      "subtitle": "Optimization Models & Methods · Course project · Spring 2026",
       "body": "<h3>The problem</h3><p>Many New York City neighborhoods have far fewer licensed childcare places than children who need them. We asked what it would cost to close every gap, and whether a realistic plan would look different from an ideal one.</p><h3>The approach</h3><ul><li><strong>Ideal model:</strong> an integer program in Gurobi that chose the cheapest mix of expanding existing centers and building new ones.</li><li><strong>Realistic model:</strong> added limits on how far a center can expand, costs that rise with expansion, and a minimum distance between facilities.</li><li><strong>Policy rules:</strong> both models covered overall demand by zip code and a separate requirement for children under five.</li></ul><h3>Testing the results</h3><p>Some zip codes had missing data, so we compared several ways of filling the gaps. We also changed the demand and cost assumptions to see how much the budget moved, and compared solution quality with solving time.</p><h3>What we found</h3><p>The realistic plan cost noticeably more than the ideal one, which shows how much practical limits matter in planning. Expanding large centers was often better value than expanding small ones, because fixed costs are spread over more places.</p><h3>The takeaway</h3><p>An ideal model is useful as a lower bound, but a budget should be built on real constraints. Showing both makes the cost of each constraint visible to decision-makers.</p>",
       "id": 4,
-      "period": "Optimization Under Constraints · Spring 2026",
-      "label": "Integer programming",
+      "period": "Optimization Models & Methods · Course project · Spring 2026",
+      "label": "Optimization",
       "fact": "Closing childcare gaps across New York City at the lowest cost"
     },
     {
@@ -56,14 +56,14 @@
       "fact": "Matching readers who finished the same book into small discussion groups"
     },
     {
-      "category": "OPERATIONS RESEARCH · COLUMBIA",
+      "category": "OPTIMIZATION · COLUMBIA",
       "title": "Routing & Scheduling",
       "summary": "From a 220-node Columbia crown to the constraints behind NBA scheduling.",
       "subtitle": "Optimization Models & Methods · Course projects",
       "body": "<h3>The problem</h3><p>Two course projects explored how optimization handles decisions with too many combinations to check by hand: finding the shortest route through hundreds of points, and building a fairer schedule for a basketball league.</p><h3>Route planning</h3><p>We turned a drawing of the Columbia crown into 220 points and solved it as a traveling salesperson problem, producing one continuous line through all of them. Limiting each point to its nearest neighbors kept the problem small enough for Gurobi to solve exactly.</p><h3>NBA scheduling</h3><ul><li><strong>Defining fairness:</strong> translated a vague goal into measurable objectives, including total miles, the most-traveled team, and time-zone changes.</li><li><strong>Modeling:</strong> built an integer program using real travel distances, keeping each team's home and away dates fixed.</li><li><strong>Diagnosing conflicts:</strong> when a strict time-zone rule made the schedule impossible, used IIS analysis to find the conflicting constraints and relaxed as few as possible.</li></ul><h3>What we found</h3><p>The recommended schedule cut travel for the most-traveled team by about 11%, while adding less than 1% to total league travel. Focusing on the worst-off team gave a fairer result than minimizing total distance.</p><h3>The takeaway</h3><p>The hardest part of optimization is often agreeing on what “best” means. An infeasible model is useful too, because it reveals which requirements cannot all be true at once.</p>",
       "id": 6,
       "period": "Optimization Models & Methods · Course projects",
-      "label": "Operations research",
+      "label": "Optimization",
       "fact": "Finding the shortest routes and workable NBA schedules"
     },
     {
