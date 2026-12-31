@@ -58,11 +58,41 @@
       "note": "Connecting analysis to margin, conversion, retention, and operational outcomes."
     },
     {
-      "name": "Strategy & operations",
+      "name": "Product management",
       "skills": [
         {
-          "label": "Go-to-market strategy"
+          "label": "Customer research"
         },
+        {
+          "label": "Personas & jobs to be done"
+        },
+        {
+          "label": "RICE prioritization"
+        },
+        {
+          "label": "MRD & PRD writing"
+        },
+        {
+          "label": "Roadmapping"
+        },
+        {
+          "label": "Agile planning & user stories"
+        },
+        {
+          "label": "Prototyping"
+        },
+        {
+          "label": "Success metrics"
+        },
+        {
+          "label": "Go-to-market planning"
+        }
+      ],
+      "note": "Taking an idea from customer need to a measurable launch plan."
+    },
+    {
+      "name": "Strategy & operations",
+      "skills": [
         {
           "label": "Process mapping"
         },
