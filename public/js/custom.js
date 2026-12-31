@@ -68,4 +68,25 @@ async function init() {
     }
   }));
 }
+function initEmailLinks() {
+  // mailto: does nothing without a mail app, so also copy the address and offer Gmail.
+  const notice = document.querySelector('#email-notice');
+  let timer;
+  document.querySelectorAll('a[href^="mailto:"]').forEach(link => link.addEventListener('click', async () => {
+    const address = link.getAttribute('href').replace('mailto:', '');
+    let copied = true;
+    try { await navigator.clipboard.writeText(address); }
+    catch { copied = false; }
+    const gmail = document.createElement('a');
+    gmail.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(address)}`;
+    gmail.target = '_blank';
+    gmail.rel = 'noopener noreferrer';
+    gmail.textContent = 'Open in Gmail ↗';
+    notice.replaceChildren(copied ? `Email copied: ${address}` : `Email me at ${address}`, gmail);
+    notice.classList.add('visible');
+    clearTimeout(timer);
+    timer = setTimeout(() => notice.classList.remove('visible'), 10000);
+  }));
+}
+initEmailLinks();
 init();

@@ -154,6 +154,37 @@ header {
   font-size:13px;
   color:var(--muted);
 }
+.email-notice {
+  position:fixed;
+  left:50%;
+  bottom:24px;
+  transform:translateX(-50%);
+  z-index:60;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:6px 16px;
+  width:max-content;
+  max-width:calc(100vw - 32px);
+  padding:14px 20px;
+  border-radius:12px;
+  background:var(--accent);
+  color:#fff;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  font-size:14px;
+  visibility:hidden;
+  opacity:0;
+  transition:opacity .2s;
+}
+.email-notice.visible {
+  visibility:visible;
+  opacity:1;
+}
+.email-notice a {
+  color:#fff;
+  font-weight:600;
+  text-decoration:underline;
+}
 .highlights {
   background:var(--alt);
   padding:32px 0;
