@@ -23,12 +23,23 @@
       "fact": "Giving first-time travelers a reason to book again"
     },
     {
+      "category": "PRODUCT MANAGEMENT · COLUMBIA",
+      "title": "Goodreads Book Club Matcher",
+      "summary": "Turning a need for post-reading discussion into a prioritized product concept.",
+      "subtitle": "Product Management · Group project · Spring 2026",
+      "body": "<h3>The problem</h3><p>Readers often finish a book and want to talk about it right away, but have no one to talk to. Goodreads has the readers and the reading data, yet offers no easy way to connect people at that moment.</p><h3>How we built the product case</h3><ol><li><strong>Segment and persona:</strong> focused on frequent readers who want conversation as well as recommendations.</li><li><strong>Research:</strong> ran a reader survey and studied app reviews and community forums. Timing and shared taste mattered most.</li><li><strong>Jobs to be done:</strong> wrote and refined statements covering discussion, recommendations, and community.</li><li><strong>Prioritization:</strong> scored competing ideas with RICE and selected the Book Club Matcher.</li><li><strong>Product design:</strong> matched readers into small groups by book, finishing date, and taste, with AI prompts to start the discussion.</li><li><strong>Requirements:</strong> mapped data flows, wrote user stories across five epics, and built a Now, Next, Later roadmap.</li><li><strong>Goals and metrics:</strong> tied the feature to a business formula, chose Weekly Active Discussion Rate as the North Star, and set separate KPIs for beta and full launch.</li></ol><h3>Outcome</h3><p>The team produced a product plan and prototype, then pitched the concept in class. Stress-testing the plan moved trust-building features earlier in the roadmap.</p><h3>The takeaway</h3><p>Matching people on a shared interest is only half the problem. The match also has to happen while the interest is fresh, so timing became a core part of the product.</p>",
+      "id": 3,
+      "period": "Product Management · Group project · Spring 2026",
+      "label": "Product management",
+      "fact": "Matching readers who finished the same book into small discussion groups"
+    },
+    {
       "category": "CLIENT PROJECT · OPEN SESAME",
       "title": "Lead Conversion & Growth",
       "summary": "An interpretable benchmark, a stronger model, and 2× conversion among flagged leads.",
       "subtitle": "Data Science Apprentice, Growth · Jan – May 2026",
       "body": "<h3>The problem</h3><p>OpenSesame, a B2B e-learning company, brings in leads from many channels, but only a small share become customers. The growth team wanted to know which leads to focus on and why some convert while others stall.</p><h3>The approach</h3><ul><li><strong>Funnel analysis:</strong> traced leads from first marketing touch to closed deal to find where they dropped off.</li><li><strong>Predictive modeling:</strong> compared an interpretable logistic regression with XGBoost, adjusting for the small share of leads that convert.</li><li><strong>Explainability:</strong> used SHAP to show which factors pushed a lead toward or away from converting.</li><li><strong>Segmentation:</strong> compared win rates and deal value across business segments and funnel types.</li></ul><h3>What we found</h3><p>Leads flagged by the model converted at twice the rate. Performance also varied widely by segment and by how a lead entered the funnel, so a single approach for every lead would miss important differences.</p><h3>How it could be used</h3><p>The findings gave the growth team a basis for deciding which leads to contact first, how to route them between channels, and where to focus marketing budget. We presented them in an executive summary written for both technical and business audiences.</p><h3>The takeaway</h3><p>A simple, explainable model is a valuable benchmark. It shows whether added complexity is worth it, and it makes the results easier for a sales team to trust and act on.</p>",
-      "id": 3,
+      "id": 4,
       "period": "Data Science Apprentice, Growth · Jan – May 2026",
       "label": "Predictive analytics",
       "fact": "Predicting which sales leads are most likely to convert"
@@ -39,21 +50,10 @@
       "summary": "Two integer programming models to examine the cost of expanding childcare access.",
       "subtitle": "Optimization Models & Methods · Course project · Spring 2026",
       "body": "<h3>The problem</h3><p>Many New York City neighborhoods have far fewer licensed childcare places than children who need them. We asked what it would cost to close every gap, and whether a realistic plan would look different from an ideal one.</p><h3>The approach</h3><ul><li><strong>Ideal model:</strong> an integer program in Gurobi that chose the cheapest mix of expanding existing centers and building new ones.</li><li><strong>Realistic model:</strong> added limits on how far a center can expand, costs that rise with expansion, and a minimum distance between facilities.</li><li><strong>Policy rules:</strong> both models covered overall demand by zip code and a separate requirement for children under five.</li></ul><h3>Testing the results</h3><p>Some zip codes had missing data, so we compared several ways of filling the gaps. We also changed the demand and cost assumptions to see how much the budget moved, and compared solution quality with solving time.</p><h3>What we found</h3><p>The realistic plan cost noticeably more than the ideal one, which shows how much practical limits matter in planning. Expanding large centers was often better value than expanding small ones, because fixed costs are spread over more places.</p><h3>The takeaway</h3><p>An ideal model is useful as a lower bound, but a budget should be built on real constraints. Showing both makes the cost of each constraint visible to decision-makers.</p>",
-      "id": 4,
+      "id": 5,
       "period": "Optimization Models & Methods · Course project · Spring 2026",
       "label": "Optimization",
       "fact": "Closing childcare gaps across New York City at the lowest cost"
-    },
-    {
-      "category": "PRODUCT MANAGEMENT · COLUMBIA",
-      "title": "Goodreads Book Club Matcher",
-      "summary": "Turning a need for post-reading discussion into a prioritized product concept.",
-      "subtitle": "Product Management · Group project · Spring 2026",
-      "body": "<h3>The problem</h3><p>Readers often finish a book and want to talk about it right away, but have no one to talk to. Goodreads has the readers and the reading data, yet offers no easy way to connect people at that moment.</p><h3>How we built the product case</h3><ol><li><strong>Segment and persona:</strong> focused on frequent readers who want conversation as well as recommendations.</li><li><strong>Research:</strong> ran a reader survey and studied app reviews and community forums. Timing and shared taste mattered most.</li><li><strong>Jobs to be done:</strong> wrote and refined statements covering discussion, recommendations, and community.</li><li><strong>Prioritization:</strong> scored competing ideas with RICE and selected the Book Club Matcher.</li><li><strong>Product design:</strong> matched readers into small groups by book, finishing date, and taste, with AI prompts to start the discussion.</li><li><strong>Requirements:</strong> mapped data flows, wrote user stories across five epics, and built a Now, Next, Later roadmap.</li><li><strong>Goals and metrics:</strong> tied the feature to a business formula, chose Weekly Active Discussion Rate as the North Star, and set separate KPIs for beta and full launch.</li></ol><h3>Outcome</h3><p>The team produced a product plan and prototype, then pitched the concept in class. Stress-testing the plan moved trust-building features earlier in the roadmap.</p><h3>The takeaway</h3><p>Matching people on a shared interest is only half the problem. The match also has to happen while the interest is fresh, so timing became a core part of the product.</p>",
-      "id": 5,
-      "period": "Product Management · Group project · Spring 2026",
-      "label": "Product management",
-      "fact": "Matching readers who finished the same book into small discussion groups"
     },
     {
       "category": "OPTIMIZATION · COLUMBIA",
