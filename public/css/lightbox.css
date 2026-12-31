@@ -23,7 +23,7 @@ dialog h3 {
 dialog li {
   margin-bottom:10px;
 }
-dialog ul {
+dialog ul,dialog ol {
   padding-left:22px;
 }
 .close-dialog {

@@ -58,6 +58,30 @@
       "note": "Connecting analysis to margin, conversion, retention, and operational outcomes."
     },
     {
+      "name": "Strategy & operations",
+      "skills": [
+        {
+          "label": "Go-to-market strategy"
+        },
+        {
+          "label": "Process mapping"
+        },
+        {
+          "label": "Cost-benefit analysis"
+        },
+        {
+          "label": "Financial modeling"
+        },
+        {
+          "label": "Benchmarking"
+        },
+        {
+          "label": "Stakeholder management"
+        }
+      ],
+      "note": "Working with the people closest to a problem, then testing their instincts with data."
+    },
+    {
       "name": "Agentic AI & LLMs",
       "skills": [
         {
@@ -76,7 +100,7 @@
           "label": "Retrieval-augmented generation"
         }
       ],
-      "note": "Coursework foundation; currently deepening applications in operations research and finance."
+      "note": "Interested in where AI agents hold up, where they break, and what they can be trusted to do."
     },
     {
       "name": "Optimization",
@@ -106,10 +130,14 @@
     "R",
     "Tableau",
     "Looker",
+    "Power BI",
     "Excel",
     "Snowflake",
     "PostgreSQL",
+    "SPSS",
     "Gurobi",
+    "n8n",
+    "LangGraph",
     "Git / GitHub"
   ]
 }

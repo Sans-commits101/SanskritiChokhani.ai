@@ -154,29 +154,29 @@ header {
   font-size:13px;
   color:var(--muted);
 }
-.stats {
+.highlights {
   background:var(--alt);
-  padding:36px 0;
+  padding:32px 0;
 }
-.stats-grid {
+.highlights-grid {
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:24px;
   text-align:center;
 }
-.stats strong {
+.highlights-grid strong {
   display:block;
-  font-size:38px;
-  letter-spacing:-.04em;
+  font-size:26px;
+  letter-spacing:-.03em;
   line-height:1.2;
 }
-.stats span {
+.highlights-grid span {
   display:block;
   font-size:14px;
   color:var(--muted);
-  margin-top:8px;
+  margin:6px 0 2px;
 }
-.stats small {
+.highlights-grid small {
   font-size:12px;
   color:var(--muted);
 }
@@ -237,9 +237,11 @@ header {
   font-weight:600;
 }
 .card-fact {
-  font-size:25px;
+  font-size:21px;
   font-weight:650;
-  letter-spacing:-.03em;
+  line-height:1.3;
+  letter-spacing:-.02em;
+  text-wrap:balance;
   color:#34584a;
   text-align:center;
 }
@@ -499,10 +501,6 @@ footer a:hover {
   .bio {
     max-width:100%;
   }
-  .stats-grid {
-    grid-template-columns:1fr 1fr;
-    gap:24px;
-  }
   .work-grid .tile {
     grid-template-columns:auto 1fr;
   }
@@ -525,7 +523,7 @@ footer a:hover {
   .content {
     padding:64px 0;
   }
-  .tile-grid,.skill-grid {
+  .tile-grid,.skill-grid,.highlights-grid {
     grid-template-columns:1fr;
   }
   .education-row {
@@ -541,15 +539,6 @@ footer a:hover {
   .hero-links .button {
     font-size:14px;
     padding:12px 17px;
-  }
-  .stats strong {
-    font-size:31px;
-  }
-  .stats span {
-    font-size:13px;
-  }
-  .stats-grid {
-    gap:26px 12px;
   }
   .brand {
     font-size:19px;
