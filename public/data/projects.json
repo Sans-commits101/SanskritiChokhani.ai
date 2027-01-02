@@ -12,23 +12,12 @@
       "fact": "AI agents that team up to answer investment questions"
     },
     {
-      "category": "PRODUCT MANAGEMENT · PRICELINE",
-      "title": "Customer Loyalty at Priceline",
-      "summary": "Taking a new feature for an AI travel assistant from customer discovery to go-to-market.",
-      "subtitle": "Digital Product Management Lab, Columbia Business School · Team project · Fall 2026",
-      "body": "<h3>The challenge</h3><p>Priceline wanted to turn more first-time bookers into repeat customers. Over a semester, our team worked with its product, loyalty, and commercial strategy leaders to take the problem from customer discovery to a feature proposal for its AI travel assistant.</p><h3>How we built the product case</h3><ul><li><strong>Customer research:</strong> ran two survey rounds with 76 responses, plus customer interviews and a competitive review, to test our hypotheses about loyalty and booking behavior.</li><li><strong>Segment and jobs to be done:</strong> compared traveler segments, chose a target, and turned validated needs into clear statements of what those customers want to accomplish.</li><li><strong>Market requirements (MRD):</strong> connected the customer problem to company objectives, existing alternatives, and product direction.</li><li><strong>Prioritization:</strong> scored competing concepts, then screened seven alternatives on customer value, feasibility, and business impact.</li><li><strong>Product requirements (PRD):</strong> defined the MVP, wrote 14 user stories, staged features as Now, Next, and Later, and built a clickable prototype.</li><li><strong>Risks and dependencies:</strong> paired regulatory, privacy, supplier, and messaging risks with mitigations, beta guardrails, and owning teams.</li><li><strong>Goals and launch:</strong> set a North Star metric, designed a holdout-based experiment, and planned a phased rollout from alpha to general availability.</li></ul><h3>Outcome</h3><p>We recommended a feature that makes trip planning easier and is designed to increase customer retention, refined it through regular sponsor feedback, and presented it to Priceline’s team.</p>",
-      "id": 2,
-      "period": "Digital Product Management Lab · Team project · Fall 2026",
-      "label": "Product management",
-      "fact": "Giving first-time travelers a reason to book again"
-    },
-    {
       "category": "PRODUCT MANAGEMENT · COLUMBIA",
       "title": "Goodreads Book Club Matcher",
       "summary": "Turning a need for post-reading discussion into a prioritized product concept.",
       "subtitle": "Product Management · Group project · Spring 2026",
       "body": "<h3>The problem</h3><p>Readers often finish a book and want to talk about it right away, but have no one to talk to. Goodreads has the readers and the reading data, yet offers no easy way to connect people at that moment.</p><h3>How we built the product case</h3><ol><li><strong>Segment and persona:</strong> focused on frequent readers who want conversation as well as recommendations.</li><li><strong>Research:</strong> ran a reader survey and studied app reviews and community forums. Timing and shared taste mattered most.</li><li><strong>Jobs to be done:</strong> wrote and refined statements covering discussion, recommendations, and community.</li><li><strong>Prioritization:</strong> scored competing ideas with RICE and selected the Book Club Matcher.</li><li><strong>Product design:</strong> matched readers into small groups by book, finishing date, and taste, with AI prompts to start the discussion.</li><li><strong>Requirements:</strong> mapped data flows, wrote user stories across five epics, and built a Now, Next, Later roadmap.</li><li><strong>Goals and metrics:</strong> tied the feature to a business formula, chose Weekly Active Discussion Rate as the North Star, and set separate KPIs for beta and full launch.</li></ol><h3>Outcome</h3><p>The team produced a product plan and prototype, then pitched the concept in class. Stress-testing the plan moved trust-building features earlier in the roadmap.</p><h3>The takeaway</h3><p>Matching people on a shared interest is only half the problem. The match also has to happen while the interest is fresh, so timing became a core part of the product.</p>",
-      "id": 3,
+      "id": 2,
       "period": "Product Management · Group project · Spring 2026",
       "label": "Product management",
       "fact": "Matching readers who finished the same book into small discussion groups"
@@ -39,7 +28,7 @@
       "summary": "An interpretable benchmark, a stronger model, and 2× conversion among flagged leads.",
       "subtitle": "Data Science Apprentice, Growth · Jan – May 2026",
       "body": "<h3>The problem</h3><p>OpenSesame, a B2B e-learning company, brings in leads from many channels, but only a small share become customers. The growth team wanted to know which leads to focus on and why some convert while others stall.</p><h3>The approach</h3><ul><li><strong>Funnel analysis:</strong> traced leads from first marketing touch to closed deal to find where they dropped off.</li><li><strong>Predictive modeling:</strong> compared an interpretable logistic regression with XGBoost, adjusting for the small share of leads that convert.</li><li><strong>Explainability:</strong> used SHAP to show which factors pushed a lead toward or away from converting.</li><li><strong>Segmentation:</strong> compared win rates and deal value across business segments and funnel types.</li></ul><h3>What we found</h3><p>Leads flagged by the model converted at twice the rate. Performance also varied widely by segment and by how a lead entered the funnel, so a single approach for every lead would miss important differences.</p><h3>How it could be used</h3><p>The findings gave the growth team a basis for deciding which leads to contact first, how to route them between channels, and where to focus marketing budget. We presented them in an executive summary written for both technical and business audiences.</p><h3>The takeaway</h3><p>A simple, explainable model is a valuable benchmark. It shows whether added complexity is worth it, and it makes the results easier for a sales team to trust and act on.</p>",
-      "id": 4,
+      "id": 3,
       "period": "Data Science Apprentice, Growth · Jan – May 2026",
       "label": "Predictive analytics",
       "fact": "Predicting which sales leads are most likely to convert"
@@ -50,7 +39,7 @@
       "summary": "Two integer programming models to examine the cost of expanding childcare access.",
       "subtitle": "Optimization Models & Methods · Course project · Spring 2026",
       "body": "<h3>The problem</h3><p>Many New York City neighborhoods have far fewer licensed childcare places than children who need them. We asked what it would cost to close every gap, and whether a realistic plan would look different from an ideal one.</p><h3>The approach</h3><ul><li><strong>Ideal model:</strong> an integer program in Gurobi that chose the cheapest mix of expanding existing centers and building new ones.</li><li><strong>Realistic model:</strong> added limits on how far a center can expand, costs that rise with expansion, and a minimum distance between facilities.</li><li><strong>Policy rules:</strong> both models covered overall demand by zip code and a separate requirement for children under five.</li></ul><h3>Testing the results</h3><p>Some zip codes had missing data, so we compared several ways of filling the gaps. We also changed the demand and cost assumptions to see how much the budget moved, and compared solution quality with solving time.</p><h3>What we found</h3><p>The realistic plan cost noticeably more than the ideal one, which shows how much practical limits matter in planning. Expanding large centers was often better value than expanding small ones, because fixed costs are spread over more places.</p><h3>The takeaway</h3><p>An ideal model is useful as a lower bound, but a budget should be built on real constraints. Showing both makes the cost of each constraint visible to decision-makers.</p>",
-      "id": 5,
+      "id": 4,
       "period": "Optimization Models & Methods · Course project · Spring 2026",
       "label": "Optimization",
       "fact": "Closing childcare gaps across New York City at the lowest cost"
@@ -61,7 +50,7 @@
       "summary": "From a 220-node Columbia crown to the constraints behind NBA scheduling.",
       "subtitle": "Optimization Models & Methods · Course projects",
       "body": "<h3>The problem</h3><p>Two course projects explored how optimization handles decisions with too many combinations to check by hand: finding the shortest route through hundreds of points, and building a fairer schedule for a basketball league.</p><h3>Route planning</h3><p>We turned a drawing of the Columbia crown into 220 points and solved it as a traveling salesperson problem, producing one continuous line through all of them. Limiting each point to its nearest neighbors kept the problem small enough for Gurobi to solve exactly.</p><h3>NBA scheduling</h3><ul><li><strong>Defining fairness:</strong> translated a vague goal into measurable objectives, including total miles, the most-traveled team, and time-zone changes.</li><li><strong>Modeling:</strong> built an integer program using real travel distances, keeping each team's home and away dates fixed.</li><li><strong>Diagnosing conflicts:</strong> when a strict time-zone rule made the schedule impossible, used IIS analysis to find the conflicting constraints and relaxed as few as possible.</li></ul><h3>What we found</h3><p>The recommended schedule cut travel for the most-traveled team by about 11%, while adding less than 1% to total league travel. Focusing on the worst-off team gave a fairer result than minimizing total distance.</p><h3>The takeaway</h3><p>The hardest part of optimization is often agreeing on what “best” means. An infeasible model is useful too, because it reveals which requirements cannot all be true at once.</p>",
-      "id": 6,
+      "id": 5,
       "period": "Optimization Models & Methods · Course projects",
       "label": "Optimization",
       "fact": "Finding the shortest routes and workable NBA schedules"
@@ -72,7 +61,7 @@
       "summary": "A regression study examining fertility patterns across 181 countries.",
       "subtitle": "Co-authored · May 2022 · ISBN 978-93-91248-57-4",
       "body": "<h3>The question</h3><p>Fertility rates differ widely around the world. This published study, which I co-authored as an undergraduate, asked which economic and social factors are most closely linked to those differences.</p><h3>The data</h3><p>We used World Bank data for 181 countries and focused on four factors: life expectancy, school enrollment, health expenditure, and unemployment.</p><h3>The approach</h3><ul><li><strong>Regression modeling:</strong> built multiple linear regression models in R and refined them step by step, removing factors that added little.</li><li><strong>Diagnostic testing:</strong> checked for heteroscedasticity, multicollinearity, and autocorrelation, which can make results look more reliable than they are.</li><li><strong>Correction:</strong> the first model failed one of these checks, so we moved to a log-linear form, which resolved the issue and improved the fit.</li></ul><h3>What we found</h3><p>Countries with higher life expectancy and school enrollment tended to have lower fertility rates, and unemployment was also a significant factor. Health expenditure did not add meaningful explanation once the others were included. The final model explained about 71% of the variation between countries.</p><h3>The takeaway</h3><p>These are associations across countries and do not prove cause and effect. The project taught me to question a model before trusting it, and to treat failed checks as a reason to improve the analysis. That habit still guides how I approach data today.</p>",
-      "id": 7,
+      "id": 6,
       "period": "Co-authored · May 2022 · ISBN 978-93-91248-57-4",
       "label": "Statistical research",
       "fact": "What is linked to fertility rates across 181 countries?"

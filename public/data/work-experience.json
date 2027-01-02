@@ -11,11 +11,20 @@
     },
     {
       "category": "SEP – DEC 2026 · NEW YORK",
+      "title": "Priceline",
+      "summary": "Student Consultant, Product Strategy",
+      "subtitle": "Digital Product Management Lab, Columbia Business School",
+      "body": "<p>Partnered with Priceline’s product, loyalty, and commercial strategy leaders to help turn first-time bookers into repeat customers. Over a semester, my team took the problem from customer discovery to a feature proposal for Priceline’s AI travel assistant.</p><h3>What we did</h3><ul><li><strong>Customer research:</strong> ran two survey rounds with 76 responses, plus customer interviews and a competitive review, to test our hypotheses about loyalty and booking behavior.</li><li><strong>Segment and jobs to be done:</strong> compared traveler segments, chose a target, and turned validated needs into clear statements of what those customers want to accomplish.</li><li><strong>Market requirements (MRD):</strong> connected the customer problem to company objectives, existing alternatives, and product direction.</li><li><strong>Product requirements (PRD):</strong> defined the MVP, wrote 14 user stories, staged features as Now, Next, and Later, and built a clickable prototype.</li><li><strong>Goals and launch:</strong> set a North Star metric, designed a holdout-based experiment, and planned a phased rollout from alpha to general availability.</li></ul><h3>Sections I wrote</h3><ul><li><strong>Solution rationale:</strong> screened seven alternatives on customer value, feasibility, and business impact.</li><li><strong>Launch risks and dependencies:</strong> paired regulatory, privacy, supplier, and messaging risks with mitigations, beta guardrails, and owning teams.</li></ul><h3>Outcome</h3><p>We recommended a feature that makes trip planning easier and is designed to increase customer retention, refined it through regular sponsor feedback, and presented it to Priceline stakeholders.</p>",
+      "id": 2,
+      "initials": "P"
+    },
+    {
+      "category": "SEP – DEC 2026 · NEW YORK",
       "title": "Columbia Engineering",
       "summary": "Course Assistant, IEOR E4101",
       "subtitle": "Probability, Statistics & Simulation",
       "body": "<ul><li>Designed rubrics and graded assignments on probability, statistical inference, and Monte Carlo simulation.</li><li>Held weekly office hours, breaking down complex statistical concepts into clear, practical steps.</li></ul>",
-      "id": 2,
+      "id": 3,
       "initials": "CU"
     },
     {
@@ -24,7 +33,7 @@
       "summary": "Python Bootcamp Instructor",
       "subtitle": "IEOR bootcamp for incoming graduate students",
       "body": "<ul><li>Taught the IEOR Python bootcamp for incoming MSBA and MS&amp;E students, leading lectures and hands-on tutorials.</li></ul>",
-      "id": 3,
+      "id": 4,
       "initials": "CU"
     },
     {
@@ -33,7 +42,7 @@
       "summary": "IEOR Student Ambassador",
       "subtitle": "Industrial Engineering & Operations Research",
       "body": "<ul><li>Represented the IEOR department to prospective students and industry partners.</li><li>Supported admissions, orientations, and employer relations events.</li></ul>",
-      "id": 4,
+      "id": 5,
       "initials": "CU"
     },
     {
@@ -42,7 +51,7 @@
       "summary": "Data Science Apprentice, Growth",
       "subtitle": "Conversion modeling & account segmentation",
       "body": "<ul><li>Achieved 2× higher conversion among flagged leads by benchmarking XGBoost against L1-regularized logistic regression.</li><li>Used SHAP to identify conversion drivers and segmentation to surface high-value accounts.</li><li>Informed channel routing and marketing budget allocation through win rate and deal value.</li><li>Completed as an industry engagement through Columbia Engineering’s Analytics in Practice course.</li></ul>",
-      "id": 5,
+      "id": 6,
       "initials": "OS"
     },
     {
@@ -51,7 +60,7 @@
       "summary": "Process Improvement Consultant",
       "subtitle": "Process analysis & repair strategy",
       "body": "<ul><li>Mapped process bottlenecks and modeled in-house, OEM, and third-party repair alternatives.</li><li>Recommended an optimal repair strategy using turnaround time and cost as decision criteria.</li><li>Completed as an industry project through Columbia Business School’s Process Improvement &amp; Growth course.</li></ul>",
-      "id": 6,
+      "id": 7,
       "initials": "Z"
     },
     {
@@ -60,7 +69,7 @@
       "summary": "Business Analyst, Auctions",
       "subtitle": "Task engine, account manager operations & dealer analytics",
       "body": "<ul><li>Built a task engine that gave Key Account Managers across India a prioritized daily list for every dealer, covering payments, vehicle pickups, and high-priority offers, in a marketplace with 2,000+ active dealers a day.</li><li>Owned daily adherence reporting, showing zonal and operations leaders which tasks were completed and where support was needed.</li><li>Investigated one region's low adherence on the ground, found that real activity was going unrecorded, and fixed it by rematching managers to dealers by language and adding an approval step for offline activity.</li><li>Analyzed dealer behavior from first bid to purchase to find the biggest drop-off points, and tightened the rules around them.</li><li>Reviewed 200+ dealer conversations to understand why dealers went dormant and set new engagement rules.</li></ul>",
-      "id": 7,
+      "id": 8,
       "initials": "S"
     },
     {
@@ -69,7 +78,7 @@
       "summary": "Data Analyst",
       "subtitle": "US FMCG client · Customer lifecycle & reporting",
       "body": "<ul><li>Built customer lifecycle segments spanning activation, retention, churn risk, and cross-sell to guide commercial strategy.</li><li>Optimized SQL pipelines through indexing and partitioning, reducing query runtime from 45 to 20 minutes.</li><li>Automated reporting to save cross-functional teams 5–7 hours per week.</li><li>Led end-to-end BI: centralized multi-source data, designed data models, and built executive dashboards on revenue, margin, marketing performance, and Amazon retail analytics.</li></ul>",
-      "id": 8,
+      "id": 9,
       "initials": "DT"
     }
   ]
